@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 20px;
+}
+
+h1 {
+  margin-bottom: 15px;
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.controls button {
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+#message {
+  margin-bottom: 20px;
+  font-weight: bold;
+  min-height: 20px;
+}
+
+.boards {
+  display: flex;
+  gap: 40px;
+}
+
+.boards h2 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(10, 30px);
+  grid-template-rows: repeat(10, 30px);
+  gap: 2px;
+}
+
+.cell {
+  border: 1px solid #999;
+  background-color: #e8f1f8;
+  padding: 0;
+  cursor: pointer;
+}
+
+.cell:disabled {
+  cursor: default;
+}
+
+.cell.ship {
+  background-color: #888;
+}
+
+.cell.hit {
+  background-color: #d64545;
+}
+
+.cell.miss {
+  background-color: #cfcfcf;
+}
